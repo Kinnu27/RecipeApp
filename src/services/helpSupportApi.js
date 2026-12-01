@@ -3,7 +3,7 @@ import { DEFAULT_RECIPE_MODE, RECIPE_MODE_IDS } from '../constants/recipeModes';
 import { fetchRecipesByIngredients } from './spoonacularApi';
 import Constants from 'expo-constants';
 
-const GEMINI_SUPPORT_MODEL = 'gemini-2.0-flash';
+const GEMINI_SUPPORT_MODEL = 'gemini-3.8-flash';
 
 function getExtraConfigValue(key) {
     return (

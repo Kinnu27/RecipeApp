@@ -1,9 +1,10 @@
 const GEMINI_API_ROOT = 'https://generativelanguage.googleapis.com/v1beta';
 const DEFAULT_GEMINI_MODELS = [
-    'gemini-1.5-flash',
-    'gemini-1.5-flash-8b',
+    'gemini-3.8-flash',
     'gemini-2.0-flash',
     'gemini-2.0-flash-lite',
+    'gemini-1.5-flash',
+    'gemini-1.5-flash-8b',
 ];
 
 function normalizeGeminiModelName(model) {

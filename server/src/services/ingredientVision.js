@@ -6,7 +6,7 @@
 // vision is the fallback so scanning keeps working until Gnani access is set up.
 
 const GEMINI_API_ROOT = 'https://generativelanguage.googleapis.com/v1beta';
-const DEFAULT_GEMINI_MODEL = 'gemini-2.5-flash';
+const DEFAULT_GEMINI_MODEL = 'gemini-3.8-flash';
 const DEFAULT_MIN_CONFIDENCE = 0.3;
 const REQUEST_TIMEOUT_MS = 25000;
 

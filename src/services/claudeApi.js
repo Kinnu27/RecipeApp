@@ -11,7 +11,7 @@ const ANTHROPIC_MODEL = 'claude-3-5-sonnet-latest';
 const OPENROUTER_MODEL = 'nvidia/nemotron-nano-12b-v2-vl:free';
 const OPENAI_MODEL = 'gpt-4o-mini';
 const GROQ_MODEL = 'meta-llama/llama-4-scout-17b-16e-instruct';
-const GEMINI_MODEL = 'gemini-1.5-flash';
+const GEMINI_MODEL = 'gemini-3.8-flash';
 
 const OPENROUTER_FALLBACK_MODELS = [
     'nvidia/nemotron-nano-12b-v2-vl:free',
@@ -95,7 +95,7 @@ function getScannerConfig() {
         return {
             provider: 'gemini',
             apiKey: geminiKey,
-            model: 'gemini-1.5-flash',
+            model: GEMINI_MODEL,
         };
     }
 
